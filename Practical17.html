@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+
+    <style>
+        body {
+            text-align: center;
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .box {
+            background: white;
+            width: 200px;
+            margin: 30px auto;
+            padding: 15px;
+            border-radius: 10px;
+            transition: 0.5s;
+        }
+
+        /* Transform */
+        .box:hover {
+            transform: scale(1.1);
+        }
+
+        img {
+            width: 180px;
+            height: 150px;
+            transition: 0.5s;
+        }
+
+        /* Image rotation */
+        img:hover {
+            transform: rotate(10deg);
+        }
+
+        button {
+            background: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            transition: 0.5s;
+        }
+
+        /* Button effect */
+        button:hover {
+            background: green;
+        }
+
+        /* Animation */
+        h1 {
+            animation: colorchange 2s infinite alternate;
+        }
+
+        @keyframes colorchange {
+            from {
+                color: blue;
+            }
+            to {
+                color: red;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Image Gallery</h1>
+
+    <div class="box">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400" alt="Flower">
+        <h2>Beautiful Flower</h2>
+        <button>Click Me</button>
+    </div>
+
+</body>
+</html>

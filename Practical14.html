@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkred;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .food {
+            background-color: white;
+            padding: 20px;
+            width: 200px;
+            border: 2px solid orange;
+            border-radius: 10px;
+        }
+
+        .food h2 {
+            color: brown;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🍔 My Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="food">
+            <h2>Pizza 🍕</h2>
+            <p>Cheese Pizza</p>
+            <p class="price">₹150</p>
+        </div>
+
+        <div class="food">
+            <h2>Burger 🍔</h2>
+            <p>Veg Burger</p>
+            <p class="price">₹100</p>
+        </div>
+
+        <div class="food">
+            <h2>Sandwich 🥪</h2>
+            <p>Cheese Sandwich</p>
+            <p class="price">₹80</p>
+        </div>
+
+        <div class="food">
+            <h2>Ice Cream 🍦</h2>
+            <p>Vanilla Ice Cream</p>
+            <p class="price">₹50</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        .profile {
+            background-color: white;
+            width: 300px;
+            margin: 80px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        /* Before pseudo-element */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After pseudo-element */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Pseudo-class */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        p:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1>My Profile</h1>
+
+        <p>Name: Anamika</p>
+        <p>Course: CSE</p>
+        <p>College: CHITKARA UNIVERSITY</p>
+
+        <button>Click Me</button>
+
+    </div>
+
+</body>
+</html>

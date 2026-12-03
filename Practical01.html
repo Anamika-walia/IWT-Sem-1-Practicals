@@ -1,0 +1,40 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tool 
+THEORY PART:
+1.what is client server architecture?
+
+        It has two parts : Client and server
+Client :A client is a computer , laptop or mobile device where user access applications and services and further it sends request to the server.
+Server: A server is a computer or software program that takes request from clients and provides services and applications to clients.
+ Example - When we open a website in chrome like Google there our device act as client and website server processes it and sends the web-page back.
+
+Types of Client server Architecture
+Figure 1: 2 Tier Architecture :It is divided between two system
+*client 
+*server
+
+Figure 2 : 3 Tier Architecture : It is divided  into three layers
+*Client
+*Application Server
+*Data server
+
+Observe HTTP requests and responses using Browser Developer Tools:
+ 
+STEPS TO BE FOLLOWED -
+ Taking example of Chitkara University website
+  
+1.Open any web browser (Google chrome) and open the website https://www.chitkara.edu.in
+2. Now right click on page and select Inspect.
+3.Click on the >> in developer tools panel there is a network tab click on that.
+4. There are many options like all ,fetch ,docs ,css etc open anyone and  For fresh requests reload the page with (Ctrl +R)
+5.Observe the list of network tab each row shows HTTP request with its Name ,Size ,Status and Type.
+6.Click on any request like (doc request)and  it open  details panel.
+7.Under the header tab observe the request details like Request method (GET/POST) ,Status code and user agent ,content type and many more.
+
+
+OBSERVATIONS:
+PARAMETERS	OBSERVED VALUE	Meaning
+Request URL	https://www.chitkara.edu.in	Address of requested resource
+Request method	GET	Retrieve Data
+Status code	200 ok	The request was successfully received and processed.
+Remote address	108.158.232.105.443	Address of server
+Content type 	Text/html	Server returned an html document

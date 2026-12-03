@@ -1,0 +1,40 @@
+
+/* Element Selector */
+nav {
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Descendant Selector */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 20px;
+}
+
+/* Hover Selector */
+nav a:hover {
+    color: greenyellow;
+    text-decoration:dotted;
+}
+
+/* Class Selector */
+.box {
+    border: 2px solid lightcyan;
+    border-radius: 10px;
+}
+
+/* ID Selector */
+#home {
+    background-color:lightcyan;
+}
+
+/* Footer Styling */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
