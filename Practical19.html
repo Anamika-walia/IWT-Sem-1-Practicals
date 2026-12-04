@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head> 
+
+<body class="bg-light"> 
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="#">Student Portal</a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Heading -->
+<div class="container text-center mt-4">
+    <h2>Welcome to Student Portal</h2>
+    <p>Manage your student information easily.</p>
+</div>
+
+<!-- Cards -->
+<div class="container mt-4">
+    <div class="row">
+
+        <div class="col-md-4 mb-3">
+            <div class="card text-center p-3">
+                <h4>Student</h4>
+                <p>View student details</p>
+                <button class="btn btn-primary">View</button>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card text-center p-3">
+                <h4>Courses</h4>
+                <p>View your courses</p>
+                <button class="btn btn-success">View</button>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card text-center p-3">
+                <h4>Results</h4>
+                <p>Check your results</p>
+                <button class="btn btn-warning">View</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Registration Form -->
+<div class="container mt-4" id="about">
+    <h3 class="text-center">Student Registration Form</h3>
+
+    <form class="bg-white p-4 shadow rounded">
+
+        <label class="form-label">Student Name</label>
+        <input type="text" class="form-control mb-3"
+        placeholder="Enter your name">
+
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control mb-3"
+        placeholder="Enter your email">
+
+        <label class="form-label">Course</label>
+        <select class="form-select mb-3">
+            <option>Select Course</option>
+            <option>BCA</option>
+            <option>CSE</option>
+            <option>B.Sc</option>
+        </select>
+
+        <button type="button" class="btn btn-primary">
+            Submit
+        </button>
+
+        <button type="reset" class="btn btn-secondary">
+            Reset
+        </button>
+
+    </form>
+</div>
+
+<!-- Footer -->
+<footer class="bg-primary text-white text-center p-3 mt-5" id="contact">
+    <p>© 2026 Student Portal</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
