@@ -1,0 +1,31 @@
+
+body {
+    margin: -10px;
+    font-family: Arial;
+}
+
+nav {
+    display: block;
+    padding: -20px;
+    background-color: blue;
+}
+
+nav a {
+    color: white;
+    text-decoration: underline;
+}
+
+.content {
+    width: 1200px;
+    margin-left: 100px;
+}
+
+img {
+    width: 1000px;
+    height: 700px;
+}
+
+footer {
+    position: absolute;
+    bottom: -100px;
+}
